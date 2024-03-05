@@ -1,4 +1,4 @@
-![Screenshot_20240305_184900](https://github.com/Proyecto-ImagIA/App/assets/122391569/818d0c99-0891-4788-9886-dfe298c62788)
+![Screenshot_20240305_184900](https://github.com/Proyecto-ImagIA/App/assets/122391569/2ee2d152-bfbc-4ce5-9f3b-ddde67b496f2)
 
 Para enviar un POST al servidor desde la aplicación Android, se utiliza un formato JSON. Aquí tienes un ejemplo del formato JSON que se envía al servidor en Node.js:
 
