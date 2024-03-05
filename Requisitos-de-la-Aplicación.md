@@ -1,10 +1,10 @@
-### Permisos
+## Permisos
 - 🌐 **Internet:** La aplicación requiere permisos para acceder a Internet (`android.permission.INTERNET`).
 - 📷 **Cámara:** La aplicación utiliza la cámara del dispositivo. Requiere el permiso de cámara (`android.permission.CAMERA`).
 - 💾 **Almacenamiento Externo:** La aplicación requiere permisos para escribir en el almacenamiento externo (`android.permission.WRITE_EXTERNAL_STORAGE`). Se especifica un máximo de SDK de 32 (`android:maxSdkVersion="32"`).
 - 🔄 **Acelerómetro:** La aplicación utiliza el sensor de acelerómetro del dispositivo (`android.permission.ACCELEROMETER`).
 
-### Configuración de la Aplicación
+## Configuración de la Aplicación
 - 🔓 **Tráfico de Texto No Cifrado:** La aplicación permite el tráfico de texto no cifrado (`android:usesCleartextTraffic="true"`).
 - 🔄 **Devolución de Llamada al Volver:** Habilita la devolución de llamada al volver (`android:enableOnBackInvokedCallback="true"`).
 - 💾 **Copia de Seguridad:** Se permite la copia de seguridad de la aplicación (`android:allowBackup="true"`).
